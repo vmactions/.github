@@ -9,6 +9,10 @@ commands there -- on the real kernel, the real libc, the real package manager,
 and, if you want, a real non-x86 CPU. No self-hosted runner, no container
 trickery, no cross-compilation guesswork.
 
+**VM Actions video tour (1:20)** &middot; [Watch on vmactions.org](https://vmactions.org/#video)
+
+https://github.com/user-attachments/assets/5a8c136d-ce30-4c16-bda7-f5084acc03b2
+
 A job is one step:
 
 ```yaml
